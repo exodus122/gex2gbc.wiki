@@ -1,0 +1,13 @@
+Gex: Enter the Gecko is a 1024kb rom, so it is made up of 64 (0x40) memory banks of size 16kb. The 64 banks are labeled 0x0 through 0x3f. There is a visual representation of the contents of each bank at  /tools/gex2.png
+
+## Code banks
+
+Banks 0, 1, 2, 4, a, b, 21, 22, 23, and 24 are the ones that contain the asm code that game runs on. They also contain data that the code uses. They can all be found in the /src/ folder.
+
+Bank 0 contains the game's main code.
+Bank 1 has the code uses by many menus, such as pause menus and password entry.
+Banks b contains code related to palettes.
+
+## Data banks
+
+All other banks only store certain data, such as sprites, tilesets, maps, blockset information, collision information. The data stored in these banks is stored in the /gfx/ and /maps/ folders.
