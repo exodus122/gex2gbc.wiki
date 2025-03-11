@@ -1,4 +1,4 @@
-Gex: Enter the Gecko is a 1024kb rom, so it is made up of 64 (0x40) memory banks of size 16kb. The 64 banks are labeled 0x0 through 0x3f. There is a visual representation of the contents of each bank at  /tools/gex2.png
+Gex: Enter the Gecko is a 1024kb rom, so it is made up of 64 (0x40) memory banks of size 16kb. The 64 banks are labeled 0x0 through 0x3f. A list of the fles contained in each bank can be found at "/src/game.asm". There is a visual representation of the contents of each bank at "/tools/gex2.png".
 
 ## Code banks
 
