@@ -8,7 +8,7 @@ Banks 0, 1, 2, 4, a, b, 21, 22, 23, and 24 are the ones that contain the asm cod
 -Bank 1 has the code uses by many menus, such as pause menus, mission select screens, and password entry.  
 -Bank 2 handles updating objects (such as enemies and probably Gex).  
 -Bank 3 is made up of miscellaneous code and data.  
--Bank a handles loading objects
+-Bank a handles loading objects.  
 -Bank b contains code related to collectible positions on the map, gex's spawn positions, and most palettes.  
 -Banks 21, 22, 23, and 24 handle the audio. The code in these four banks is identical and duplicated. They have different data for the different songs and sound effects.  
 
